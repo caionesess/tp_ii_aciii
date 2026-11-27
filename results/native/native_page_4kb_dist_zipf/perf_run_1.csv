@@ -1,0 +1,7 @@
+# started on Thu Nov 26 22:53:53 2026
+
+460755439,,cpu_core/cycles/,114669438,100,00,,
+962797170,,cpu_core/instructions/,114684685,100,00,2,insn per cycle
+298218302,,cpu_core/dTLB-loads/,114694583,100,00,,
+559227,,cpu_core/dTLB-load-misses/,114696779,100,00,0,of all dTLB cache accesses
+559224,,cpu_core/dtlb_load_misses.walk_completed/,114705297,100,00,,

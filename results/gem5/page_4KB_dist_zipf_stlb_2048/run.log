@@ -1,0 +1,31 @@
+Global frequency set at 1000000000000 ticks per second
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (16384 Mbytes) does not match the address range assigned (2048 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/stats/storage.hh:278: warn: Bucket size (4) does not divide range [1:32] into equal-sized buckets. Rounding up.
+src/base/stats/storage.hh:278: warn: Bucket size (4) does not divide range [1:8] into equal-sized buckets. Rounding up.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.1
+gem5 compiled Nov 26 2026 20:27:05
+gem5 started Nov 26 2026 22:18:10
+gem5 executing on caio-dell, pid 28208
+command line: /home/caioneses/TP_ACIII/gem5-src/build/X86/gem5.opt --outdir=results/gem5/page_4KB_dist_zipf_stlb_2048 gem5_configs/run_tlb_exp.py --bin=./bench_gem5 --page-size=4KB --dist=zipf --stlb-entries=2048 --roi-insts=10000000
+
+info: Standard input is not a terminal, disabling listeners.
+--- Iniciando simulação: Page=4KB | Dist=zipf | STLB=2048 ---
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[Setup] V=25000 d=512 (48.8281 MB) | page=4kb | dist=zipf | queries=15000
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[Fase 1 - Setup] Concluído! Iniciando ROI de 10M instruções...
+--- Simulação concluída com sucesso ---
